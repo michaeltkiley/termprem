@@ -10,9 +10,8 @@ import argparse
 from datetime import date
 from pathlib import Path
 
-from lib_fetch import fetch_if_missing
+from lib_fetch import fetch_fred
 
-URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDTARMDLR"
 
 
 def main():
@@ -23,7 +22,7 @@ def main():
     args = ap.parse_args()
 
     out_path = Path(args.data_dir) / f"{args.date}_fedtarmdlr.csv"
-    fetch_if_missing(URL, out_path, args.force)
+    fetch_fred(["FEDTARMDLR"], out_path, args.force)
 
 
 if __name__ == "__main__":
