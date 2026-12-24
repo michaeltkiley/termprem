@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "tracker": "termprem",
+ "run_time": "2026-12-24T18:27:12+00:00",
+ "status": "ok",
+ "code_version": null,
+ "measures": [
+  {
+   "id": "yield_10y",
+   "label": "10-year Treasury yield",
+   "value": 5.02,
+   "unit": "percent",
+   "reference_period": "2026-12-22",
+   "target_period": "2026-12-22",
+   "data_through": "2026-12-22",
+   "inputs_id": "1605c4778dfa6394",
+   "source": "official",
+   "provenance": "as_published"
+  },
+  {
+   "id": "tp10_discounted_var",
+   "label": "10-year term premium, discounted VAR",
+   "value": 0.7123,
+   "unit": "percent",
+   "reference_period": "2026-12-22",
+   "target_period": "2026-12-22",
+   "data_through": "2026-12-22",
+   "inputs_id": "fcb83d655f24cfd2",
+   "source": "model",
+   "provenance": "as_published"
+  },
+  {
+   "id": "tp10_recursive_var",
+   "label": "10-year term premium, recursive VAR",
+   "value": 0.232,
+   "unit": "percent",
+   "reference_period": "2026-12-22",
+   "target_period": "2026-12-22",
+   "data_through": "2026-12-22",
+   "inputs_id": "336615c341b67895",
+   "source": "model",
+   "provenance": "as_published"
+  },
+  {
+   "id": "tp10_kim_wright",
+   "label": "10-year term premium, Kim-Wright",
+   "value": 0.8779,
+   "unit": "percent",
+   "reference_period": "2026-12-22",
+   "target_period": "2026-12-22",
+   "data_through": "2026-12-22",
+   "inputs_id": "ba8eba5b88215606",
+   "source": "external",
+   "provenance": "as_published"
+  },
+  {
+   "id": "tp10_acm",
+   "label": "10-year term premium, ACM",
+   "value": 0.6609,
+   "unit": "percent",
+   "reference_period": "2026-12-22",
+   "target_period": "2026-12-22",
+   "data_through": "2026-12-22",
+   "inputs_id": "35ec24b37a92ba3a",
+   "source": "external",
+   "provenance": "as_published"
+  },
+  {
+   "id": "policy_rate_lower",
+   "label": "Federal funds target range, lower limit",
+   "value": 4.0,
+   "unit": "percent",
+   "reference_period": "2026-12-24",
+   "target_period": "2026-12-24",
+   "data_through": "2026-12-24",
+   "inputs_id": "7942655c1cdb34b0",
+   "source": "official",
+   "provenance": "as_published"
+  },
+  {
+   "id": "policy_rate_upper",
+   "label": "Federal funds target range, upper limit",
+   "value": 4.25,
+   "unit": "percent",
+   "reference_period": "2026-12-24",
+   "target_period": "2026-12-24",
+   "data_through": "2026-12-24",
+   "inputs_id": "d0e211ecdf3e7693",
+   "source": "official",
+   "provenance": "as_published"
+  }
+ ]
+}
