@@ -39,14 +39,27 @@ jobs:
           python3 05_build_estimates.py --force
           python3 06_build_dashboard.py
 
+      - name: Write summary.json
+        id: summary
+        continue-on-error: true   # must not hold back the dashboard commit; the last step reports the failure
+        working-directory: scripts
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 07_write_summary.py
+
       - name: Commit updated dashboard if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/index.html docs/termprem.csv
+          if [ -f docs/summary.json ]; then git add docs/summary.json; fi
           git diff --staged --quiet || git commit -m "Update dashboard $(date -u +%Y-%m-%d)"
           for i in 1 2 3 4 5; do
             git push && break
             git pull --rebase --autostash origin main
           done
           git push  # fails the step if every retry was rejected
+
+      - name: Fail if summary.json was not written
+        if: ${{ !cancelled() && steps.summary.outcome == 'failure' }}
+        run: exit 1
