@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "tracker": "termprem",
- "run_time": "2026-12-24T18:27:12+00:00",
+ "run_time": "2026-12-25T17:21:42+00:00",
  "status": "ok",
  "code_version": null,
  "measures": [
@@ -70,10 +70,10 @@
    "label": "Federal funds target range, lower limit",
    "value": 4.0,
    "unit": "percent",
-   "reference_period": "2026-12-24",
-   "target_period": "2026-12-24",
-   "data_through": "2026-12-24",
-   "inputs_id": "7942655c1cdb34b0",
+   "reference_period": "2026-12-25",
+   "target_period": "2026-12-25",
+   "data_through": "2026-12-25",
+   "inputs_id": "a8e5121744239295",
    "source": "official",
    "provenance": "as_published"
   },
@@ -82,10 +82,10 @@
    "label": "Federal funds target range, upper limit",
    "value": 4.25,
    "unit": "percent",
-   "reference_period": "2026-12-24",
-   "target_period": "2026-12-24",
-   "data_through": "2026-12-24",
-   "inputs_id": "d0e211ecdf3e7693",
+   "reference_period": "2026-12-25",
+   "target_period": "2026-12-25",
+   "data_through": "2026-12-25",
+   "inputs_id": "d8828e04408e0c39",
    "source": "official",
    "provenance": "as_published"
   }
